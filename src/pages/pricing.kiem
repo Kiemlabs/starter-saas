@@ -1,0 +1,46 @@
+<Site canonical="https://watchglass.example/pricing/" title="Plans and pricing" summary="Compare three sample monitoring plans for individuals, studios and larger teams.">
+  <section class="plans" data-state='{"annual":false}'>
+    <p class="label">Pricing / Demo</p>
+    <h1>Choose your coverage.</h1>
+    <label class="period"><input type="checkbox" data-model="annual"> Bill annually for two months free</label>
+    <noscript>Monthly and annual prices are shown below.</noscript>
+    <div class="tiers" aria-live="polite">
+      <article>
+        <h2>Solo</h2>
+        <strong>€0</strong>
+        <p>Always free</p>
+        <ul>
+          <li>3 endpoints</li>
+          <li>5 minute checks</li>
+          <li>Email alerts</li>
+        </ul>
+        <a href="/waitlist/" class="button">Try Solo</a>
+      </article>
+      <article>
+        <h2>Studio</h2>
+        <strong data-show="!annual">€12 <small>/ month</small></strong>
+        <strong data-show="annual" hidden>€120 <small>/ year</small></strong>
+        <p>€12 monthly or €120 yearly</p>
+        <ul>
+          <li>25 endpoints</li>
+          <li>1 minute checks</li>
+          <li>Email and chat alerts</li>
+        </ul>
+        <a href="/waitlist/" class="button">Try Studio</a>
+      </article>
+      <article>
+        <h2>Team</h2>
+        <strong data-show="!annual">€36 <small>/ month</small></strong>
+        <strong data-show="annual" hidden>€360 <small>/ year</small></strong>
+        <p>€36 monthly or €360 yearly</p>
+        <ul>
+          <li>100 endpoints</li>
+          <li>30 second checks</li>
+          <li>Shared on-call rota</li>
+        </ul>
+        <a href="/waitlist/" class="button">Try Team</a>
+      </article>
+    </div>
+    <p>All prices are illustrative. No card or payment required.</p>
+  </section>
+</Site>

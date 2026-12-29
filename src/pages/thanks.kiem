@@ -1,0 +1,9 @@
+<Site canonical="" title="Address checked" summary="The waitlist demo validated the address and discarded it.">
+  <template slot="head"><meta name="robots" content="noindex"></template>
+  <section class="notice">
+    <p class="label">Waitlist / Demo complete</p>
+    <h1>That works.</h1>
+    <p>We checked your sample address and discarded it. You have not joined a mailing list.</p>
+    <a class="button" href="/">View sample report ↗</a>
+  </section>
+</Site>

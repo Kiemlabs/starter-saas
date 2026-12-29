@@ -1,0 +1,43 @@
+<Site canonical="https://watchglass.example/" title="Uptime monitoring for small teams" summary="Watchglass shows slow routes, groups alerts and tracks recovery from one place. Try the sample report.">
+  <section class="hero">
+    <div>
+      <p class="label">Private preview &nbsp; / &nbsp; Demo</p>
+      <h1>Find the slowest <em>route.</em></h1>
+      <p class="intro">Check your storefront from three cities. See which endpoint slowed down and when it recovered, all in one alert.</p>
+      <a href="/waitlist/" class="button">Try the waitlist ↗</a>
+      <a href="/pricing/" class="text">View plans</a>
+    </div>
+    <figure>
+      <figcaption><span>Sample report</span><strong>Brussels / 12:00 UTC</strong></figcaption>
+      <div class="signal"><span></span> All endpoints responding</div>
+      <table>
+        <caption>Last hour &nbsp; · &nbsp; One check every five minutes</caption>
+        <thead>
+          <tr>
+            <th>Path</th>
+            <th>Trend</th>
+            <th>Latest</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-each="trace of traces">
+            <th scope="row">{{ trace.path }}</th>
+            <td><svg aria-hidden="true" viewBox="0 0 110 40" width="154" height="56">
+              <polyline fill="none" stroke="currentColor" stroke-width="1.7" data-bind-points="trace.points" />
+            </svg></td>
+            <td>{{ trace.latest }} ms</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Orders peaked at 169 ms and recovered in ten minutes.</p>
+    </figure>
+  </section>
+  <section>
+    <h2>One alert per incident.</h2>
+    <ol class="timeline">
+      <li><span>11:35 UTC</span><strong>First warning</strong> The orders API crosses your 150 ms threshold. We wait for a second reading.</li>
+      <li><span>11:40 UTC</span><strong>Alert sent</strong> Another slow check opens one incident for your team.</li>
+      <li><span>11:50 UTC</span><strong>Recovery</strong> The API is back below the limit for two checks. The incident closes.</li>
+    </ol>
+  </section>
+</Site>
